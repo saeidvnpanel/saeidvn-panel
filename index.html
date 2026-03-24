@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>Melbet Contacts - Neon Cyber Gold</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at top, #111 0, #000 55%, #000 100%);
+      color: #f5f5f5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      overflow: hidden;
+    }
+
+    /* Cyber grid background */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255, 215, 0, 0.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 215, 0, 0.06) 1px, transparent 1px);
+      background-size: 40px 40px;
+      opacity: 0.4;
+      pointer-events: none;
+      mix-blend-mode: screen;
+    }
+
+    .melbet-shell {
+      position: relative;
+      max-width: 860px;
+      width: 100%;
+    }
+
+    /* Outer neon frame */
+    .melbet-frame {
+      position: relative;
+      padding: 2px;
+      border-radius: 22px;
+      background:
+        conic-gradient(
+          from 180deg,
+          rgba(255, 215, 0, 0.1),
+          rgba(255, 215, 0, 0.9),
+          rgba(255, 215, 0, 0.1),
+          rgba(255, 215, 0, 0.9),
+          rgba(255, 215, 0, 0.1)
+        );
+      box-shadow:
+        0 0 30px rgba(255, 215, 0, 0.5),
+        0 0 80px rgba(0, 0, 0, 1);
+      animation: frameGlow 6s linear infinite;
+    }
+
+    @keyframes frameGlow {
+      0% {
+        filter: hue-rotate(0deg);
+      }
+      100% {
+        filter: hue-rotate(20deg);
+      }
+    }
+
+    .melbet-card {
+      position: relative;
+      border-radius: 20px;
+      background:
+        radial-gradient(circle at top left, rgba(255, 215, 0, 0.18), transparent 55%),
+        radial-gradient(circle at bottom right, rgba(255, 215, 0, 0.12), transparent 55%),
+        linear-gradient(145deg, #050505, #111);
+      border: 1px solid rgba(255, 215, 0, 0.25);
+      padding: 20px 22px 22px;
+      overflow: hidden;
+    }
+
+    .melbet-card::before {
+      content: "";
+      position: absolute;
+      inset: -40%;
+      background:
+        radial-gradient(circle at 0 0, rgba(255, 255, 255, 0.06), transparent 55%),
+        radial-gradient(circle at 100% 100%, rgba(255, 255, 255, 0.04), transparent 55%);
+      opacity: 0.7;
+      mix-blend-mode: screen;
+      pointer-events: none;
+    }
+
+    .melbet-inner-glass {
+      position: relative;
+      border-radius: 16px;
+      border: 1px solid rgba(255, 215, 0, 0.25);
+      background: linear-gradient(135deg, rgba(0, 0, 0, 0.9), rgba(12, 12, 12, 0.96));
+      padding: 16px 18px 18px;
+      box-shadow:
+        0 18px 40px rgba(0, 0, 0, 0.9),
+        0 0 40px rgba(255, 215, 0, 0.15);
+      backdrop-filter: blur(10px);
+    }
+
+    .melbet-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .melbet-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .melbet-logo-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: 14px;
+      background:
+        radial-gradient(circle at 30% 20%, #fff7c2, #ffd700);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #000;
+      font-weight: 900;
+      font-size: 20px;
+      box-shadow:
+        0 0 20px rgba(255, 215, 0, 0.9),
+        0 0 40px rgba(255, 215, 0, 0.7);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .melbet-logo-mark::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.4), transparent 60%);
+      mix-blend-mode: screen;
+      opacity: 0.7;
+    }
+
+    .melbet-logo-text {
+      font-weight: 900;
+      letter-spacing: 0.12em;
+      font-size: 19px;
+      text-transform: uppercase;
+      color: #ffe76a;
+      text-shadow:
+        0 0 10px rgba(255, 215, 0, 0.9),
+        0 0 20px rgba(255, 215, 0, 0.7);
+    }
+
+    .melbet-tag {
+      border-radius: 999px;
+      border: 1px solid rgba(255, 215, 0, 0.6);
+      padding: 5px 12px;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: #ffd700;
+      background: radial-gradient(circle at top, rgba(255, 215, 0, 0.18), rgba(0, 0, 0, 0.9));
+      box-shadow: 0 0 16px rgba(255, 215, 0, 0.5);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .melbet-tag-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #00ff9d;
+      box-shadow: 0 0 10px rgba(0, 255, 157, 0.9);
+    }
+
+    .melbet-section-title {
+      position: relative;
+      font-size: 15px;
+      font-weight: 700;
+      margin: 6px 0 12px;
+      color: #ffe680;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .melbet-section-title::before {
+      content: "";
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #ffd700;
+      box-shadow:
+        0 0 10px rgba(255, 215, 0, 1),
+        0 0 20px rgba(255, 215, 0, 0.8);
+    }
+
+    .melbet-section-title::after {
+      content: "";
+      height: 1px;
+      width: 80px;
+      background: linear-gradient(90deg, #ffd700, transparent);
+      opacity: 0.8;
+    }
+
+    .melbet-grid {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    @media (min-width: 720px) {
+      .melbet-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .melbet-item {
+      position: relative;
+      border-radius: 14px;
+      padding: 10px 11px;
+      background:
+        radial-gradient(circle at top left, rgba(255, 215, 0, 0.18), rgba(10, 10, 10, 0.96));
+      border: 1px solid rgba(255, 215, 0, 0.4);
+      box-shadow:
+        0 0 18px rgba(255, 215, 0, 0.25),
+        0 10px 26px rgba(0, 0, 0, 0.9);
+      overflow: hidden;
+    }
+
+    .melbet-item::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.12), transparent 60%);
+      opacity: 0;
+      transition: opacity 0.18s ease-out;
+      pointer-events: none;
+      mix-blend-mode: screen;
+    }
+
+    .melbet-item:hover::before {
+      opacity: 1;
+    }
+
+    .melbet-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: #ffe680;
+      text-shadow: 0 0 8px rgba(255, 215, 0, 0.7);
+    }
+
+    .melbet-email-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .melbet-email {
+      font-size: 12px;
+      direction: ltr;
+      text-align: left;
+      color: #ffffff;
+      word-break: break-all;
+      text-shadow: 0 0 6px rgba(0, 0, 0, 0.9);
+    }
+
+    .melbet-copy-btn {
+      position: relative;
+      border: none;
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 11px;
+      cursor: pointer;
+      background:
+        radial-gradient(circle at 30% 0, #fff7c2, #ffd700);
+      color: #000;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      box-shadow:
+        0 0 14px rgba(255, 215, 0, 0.9),
+        0 0 26px rgba(255, 215, 0, 0.7);
+      transition:
+        transform 0.12s ease-out,
+        box-shadow 0.12s ease-out,
+        background 0.12s ease-out;
+      white-space: nowrap;
+      overflow: hidden;
+    }
+
+    .melbet-copy-btn::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(120deg, rgba(255, 255, 255, 0.7), transparent 60%);
+      opacity: 0;
+      transform: translateX(-100%);
+      transition: transform 0.35s ease-out, opacity 0.35s ease-out;
+      pointer-events: none;
+      mix-blend-mode: screen;
+    }
+
+    .melbet-copy-btn:hover::after {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .melbet-copy-btn:hover {
+      transform: translateY(-1px) scale(1.02);
+      box-shadow:
+        0 0 20px rgba(255, 215, 0, 1),
+        0 0 30px rgba(255, 215, 0, 0.9);
+      background: radial-gradient(circle at 30% 0, #fffad0, #ffe45c);
+    }
+
+    .melbet-copy-btn:active {
+      transform: translateY(0) scale(0.99);
+      box-shadow:
+        0 0 10px rgba(255, 215, 0, 0.8),
+        0 0 18px rgba(255, 215, 0, 0.7);
+    }
+
+    .melbet-copy-icon {
+      width: 13px;
+      height: 13px;
+      border-radius: 3px;
+      border: 1px solid #000;
+      position: relative;
+    }
+
+    .melbet-copy-icon::before {
+      content: "";
+      position: absolute;
+      width: 9px;
+      height: 9px;
+      border-radius: 2px;
+      border: 1px solid #000;
+      top: -3px;
+      left: 3px;
+      background: rgba(0, 0, 0, 0.1);
+    }
+
+    .melbet-note-block {
+      position: relative;
+      margin-top: 4px;
+      padding: 10px 11px;
+      border-radius: 14px;
+      background: radial-gradient(circle at top, rgba(0, 0, 0, 0.9), rgba(10, 10, 10, 0.96));
+      border: 1px dashed rgba(255, 215, 0, 0.6);
+      font-size: 12px;
+      line-height: 1.7;
+      color: #f5f5f5;
+      box-shadow: 0 0 18px rgba(255, 215, 0, 0.25);
+    }
+
+    .melbet-note-block::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.08), transparent 60%);
+      opacity: 0.7;
+      mix-blend-mode: screen;
+      pointer-events: none;
+    }
+
+    .melbet-note-inner {
+      position: relative;
+      z-index: 1;
+    }
+
+    .melbet-note-title {
+      font-weight: 800;
+      color: #ffd700;
+      margin-bottom: 4px;
+      font-size: 12px;
+      text-shadow: 0 0 10px rgba(255, 215, 0, 0.9);
+    }
+
+    .melbet-note-block ul {
+      list-style: none;
+      padding-right: 12px;
+      margin-top: 4px;
+    }
+
+    .melbet-note-block li {
+      position: relative;
+      margin-bottom: 4px;
+    }
+
+    .melbet-note-block li::before {
+      content: "•";
+      position: absolute;
+      right: -10px;
+      color: #ffd700;
+      font-size: 14px;
+      top: 0;
+      text-shadow: 0 0 8px rgba(255, 215, 0, 0.9);
+    }
+
+    .melbet-contact-footer {
+      position: relative;
+      margin-top: 10px;
+      padding-top: 8px;
+      border-top: 1px solid rgba(255, 215, 0, 0.35);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 12px;
+      color: #f0f0f0;
+    }
+
+    .melbet-contact-footer span {
+      opacity: 0.95;
+    }
+
+    .melbet-hotline-pill {
+      border-radius: 999px;
+      padding: 4px 11px;
+      border: 1px solid rgba(255, 215, 0, 0.7);
+      background: radial-gradient(circle at top, rgba(0, 0, 0, 0.9), rgba(255, 215, 0, 0.18));
+      color: #ffd700;
+      font-size: 11px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+      box-shadow: 0 0 16px rgba(255, 215, 0, 0.6);
+    }
+
+    .melbet-hotline-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #ff5252;
+      box-shadow:
+        0 0 10px rgba(255, 82, 82, 1),
+        0 0 18px rgba(255, 82, 82, 0.9);
+      animation: pulseDot 1.4s ease-in-out infinite;
+    }
+
+    @keyframes pulseDot {
+      0% {
+        transform: scale(1);
+        opacity: 1;
+      }
+      50% {
+        transform: scale(1.4);
+        opacity: 0.6;
+      }
+      100% {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    .melbet-toast {
+      position: fixed;
+      bottom: 18px;
+      left: 50%;
+      transform: translateX(-50%) translateY(120%);
+      background: radial-gradient(circle at top, #111, #000);
+      color: #ffd700;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 215, 0, 0.8);
+      font-size: 12px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      box-shadow:
+        0 0 18px rgba(0, 0, 0, 1),
+        0 0 24px rgba(255, 215, 0, 0.7);
+      opacity: 0;
+      transition: transform 0.25s ease-out, opacity 0.25s ease-out;
+      z-index: 50;
+    }
+
+    .melbet-toast.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+
+    .melbet-toast-icon {
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: #ffd700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #000;
+      font-size: 11px;
+      font-weight: 900;
+      box-shadow: 0 0 12px rgba(255, 215, 0, 1);
+    }
+  </style>
+</head>
+<body>
+  <div class="melbet-shell">
+    <div class="melbet-frame">
+      <div class="melbet-card">
+        <div class="melbet-inner-glass">
+          <div class="melbet-header">
+            <div class="melbet-logo">
+              <div class="melbet-logo-mark">M</div>
+              <div class="melbet-logo-text">MELBET</div>
+            </div>
+            <div class="melbet-tag">
+              <div class="melbet-tag-dot"></div>
+              <span>Support & Contacts</span>
+            </div>
+          </div>
+
+          <div class="melbet-section-title">ایمیل پشتیبانی و بخش‌های مختلف</div>
+
+          <div class="melbet-grid">
+            <div class="melbet-item">
+              <div class="melbet-label">ایمیل پشتیبانی:</div>
+              <div class="melbet-email-row">
+                <div class="melbet-email">info-ir@melbet.com</div>
+                <button class="melbet-copy-btn" data-email="info-ir@melbet.com">
+                  <div class="melbet-copy-icon"></div>
+                  <span>Copy</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="melbet-item">
+              <div class="melbet-label">ایمیل امنیتی:</div>
+              <div class="melbet-email-row">
+                <div class="melbet-email">security@melbet.com</div>
+                <button class="melbet-copy-btn" data-email="security@melbet.com">
+                  <div class="melbet-copy-icon"></div>
+                  <span>Copy</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="melbet-item">
+              <div class="melbet-label">ایمیل بلاک:</div>
+              <div class="melbet-email-row">
+                <div class="melbet-email">license@melbet.com</div>
+                <button class="melbet-copy-btn" data-email="license@melbet.com">
+                  <div class="melbet-copy-icon"></div>
+                  <span>Copy</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="melbet-item">
+              <div class="melbet-label">روابط اجتماعی و تبلیغات:</div>
+              <div class="melbet-email-row">
+                <div class="melbet-email">cooperation@melbet.team</div>
+                <button class="melbet-copy-btn" data-email="cooperation@melbet.team">
+                  <div class="melbet-copy-icon"></div>
+                  <span>Copy</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="melbet-item">
+              <div class="melbet-label">درخواست های مشارکت (شرکت های شرط بندی):</div>
+              <div class="melbet-email-row">
+                <div class="melbet-email">agents@melbet.com</div>
+                <button class="melbet-copy-btn" data-email="agents@melbet.com">
+                  <div class="melbet-copy-icon"></div>
+                  <span>Copy</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="melbet-item">
+              <div class="melbet-label">همکاران (برنامه وابسته):</div>
+              <div class="melbet-email-row">
+                <div class="melbet-email">support@melbetaffiliates.com</div>
+                <button class="melbet-copy-btn" data-email="support@melbetaffiliates.com">
+                  <div class="melbet-copy-icon"></div>
+                  <span>Copy</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="melbet-note-block">
+            <div class="melbet-note-inner">
+              <div class="melbet-note-title">نکات مهم</div>
+              <ul>
+                <li>برای موارد مرتبط با برنامه وابسته کاربر رو هدایت کنید به بخش اطلاعات و یا خود برنامه وابسته. صرفا زمانی میشه داخل چت ایمیل رو ارسال کرد این بخش دچار مشکل باشه و لود نشه</li>
+                <li>برای کاربرانی که تمایل دارن یک نماینده بشن، کاربر باید راهنمایی بشه به صفحه واریز و با آیدی تلگرام مکاتبه کنه. بخش یک نماینده شوید سایت برای کاربران ایرانی در دسترس نیست.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="melbet-contact-footer">
+            <span>تماس: سایت درخواست تماس و هات لاین دارد</span>
+            <div class="melbet-hotline-pill">
+              <div class="melbet-hotline-dot"></div>
+              <span>Hotline Active</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="melbet-toast" id="melbetToast">
+    <div class="melbet-toast-icon">✓</div>
+    <span>کپی شد</span>
+  </div>
+
+  <script>
+    (function () {
+      var buttons = document.querySelectorAll(".melbet-copy-btn");
+      var toast = document.getElementById("melbetToast");
+      var toastTimeout;
+
+      function showToast() {
+        if (!toast) return;
+        toast.classList.add("show");
+        clearTimeout(toastTimeout);
+        toastTimeout = setTimeout(function () {
+          toast.classList.remove("show");
+        }, 1600);
+      }
+
+      function copyText(text) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(showToast);
+        } else {
+          var temp = document.createElement("textarea");
+          temp.value = text;
+          document.body.appendChild(temp);
+          temp.select();
+          try {
+            document.execCommand("copy");
+          } catch (e) {}
+          document.body.removeChild(temp);
+          showToast();
+        }
+      }
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var email = btn.getAttribute("data-email");
+          if (email) {
+            copyText(email);
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
+```
